@@ -301,7 +301,7 @@ function ProductList({ onHomeClick }) {
                                         <div className='product-title'>{plant.name}</div>
                                         <div className='product-description'>{plant.description}</div>
                                         <div className='product-cost'>{plant.cost}</div>
-                                        <button className='product-button' onClick={() => handleAddToCart(plant)}>Add to Cart</button>
+                                        <button className='product-button' disabled={addedToCart[plant.name]} onClick={() => handleAddToCart(plant)}>{!addedToCart[plant.name] ? 'Add to Cart' : 'Added to Cart'}</button>
                                     </div>
                                 ))}
                             </div>
